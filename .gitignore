@@ -9,8 +9,7 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Data files (exclude for students)
-data/
+# Data files: train.csv/test.csv are tracked so CI can run the workflow tests
 
 # Model files
 *.pkl
